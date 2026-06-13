@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 author '22scripts, xLaugh'
 lua54 'yes'
-version '0.0.4'
+version '0.0.5'
 
 escrow_ignore {
     'config.lua',
